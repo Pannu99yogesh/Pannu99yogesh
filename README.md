@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Yogesh Pannu — Generative AI Developer">
+<img src="assets/header.svg" width="100%" alt="Yogesh Pannu — AI and Cybersecurity Developer">
 
 ### I turn curious questions into useful AI tools.
 
-I build practical applications with Python, LLMs, retrieval systems and multi-agent workflows.
+I build practical applications with Python, AI/ML and cybersecurity-focused detection tools.
 
 **Gurugram University · B.Tech in Artificial Intelligence (2023–2027) · Gurugram, India**
 
@@ -16,10 +16,10 @@ I build practical applications with Python, LLMs, retrieval systems and multi-ag
 
 ## A little about me
 
-- 🤖 Interested in **Generative AI, LLM applications, RAG and intelligent agents**.
-- 🛠️ I enjoy taking an idea from a rough prototype to a working application.
-- 🧩 Building with **Python, LangChain, LangGraph and Streamlit**.
-- 🎯 Open to **AI/ML internships and entry-level opportunities**.
+- 🛡️ Exploring **SOC operations, threat detection, phishing analysis and security investigations**.
+- 🤖 Also interested in **Generative AI, LLM applications, RAG and intelligent agents**.
+- 🛠️ I enjoy taking ideas from prototypes to deployed, usable applications.
+- 🎯 Open to **Cybersecurity / SOC Analyst and AI/ML entry-level opportunities**.
 
 ---
 
@@ -87,6 +87,40 @@ A voice-driven desktop assistant that routes spoken commands to different tools.
 - Desktop interface built with PyQt5
 
 **Python · PyQt5 · Cohere · Groq · Selenium**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ [PHISHGUARD](https://github.com/Pannu99yogesh/PHISHGUARD)
+
+[**Try the live app ↗**](https://phishguard1.streamlit.app/)
+
+A machine-learning web app that analyzes URL structure and classifies potentially phishing URLs.
+
+- Random Forest classifier trained on a balanced 40,000-record dataset sample
+- 14 engineered URL features for lexical and structural analysis
+- Single URL scanning, bulk CSV scanning and downloadable results
+- Test-split performance: 96.95% accuracy and 95.30% phishing recall
+
+**Python · Pandas · scikit-learn · Random Forest · Streamlit**
+
+</td>
+<td width="50%" valign="top">
+
+### 🌙 [NIGHTWATCH](https://github.com/Pannu99yogesh/NIGHTWATCH)
+
+[**Try the live app ↗**](https://night-watch.streamlit.app/)
+
+A SOC-style security monitoring dashboard for authentication-log analysis and brute-force detection.
+
+- Ingests and normalizes authentication logs from CSV files
+- Detects repeated failed logins and flags suspicious source IPs
+- Includes event filtering, IP investigation and incident timelines
+- Maps brute-force detection to MITRE ATT&CK T1110
+
+**Python · Pandas · Streamlit · Log Analysis · Detection Logic**
 
 </td>
 </tr>
